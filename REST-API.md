@@ -20,7 +20,7 @@ The following is a doc for using our backend API.
 
 | HTTP Requests 	| Description of Action 	| Response (JSON)                	|
 |:-------------:	|-----------------------	|--------------------------------	|
-| GET           	| Authenticate user.        	| success, status, message, user 	|
+| POST          	| Authenticate user.        	| success, status, message, user 	|
  
 A user object might look something like:
 
