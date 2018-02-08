@@ -50,7 +50,7 @@ The basic structure for the return is `bool success, string status, string messa
 |:-------------:	|-----------------------|-------------------------------|--------------------------------	|
 | POST          	| Authenticate user.    | email, password    	| success, status, message, user 	|
  
-`route: /api/users/emails/`
+`route: /api/users/email/`
 
 | HTTP Requests 	| Description of Action | Expected Data from Front-End	| Response (JSON)                	|
 |:-------------:	|-----------------------|-------------------------------|--------------------------------	|
