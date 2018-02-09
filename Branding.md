@@ -6,7 +6,7 @@ http://paletton.com/#uid=13o0u0kllllaFw0g0qFqFg0w0aF
 
 
 
-| HTTP Requests 	| Description of Action  | Expected Data from Front-End	| Response (JSON)                	|
+| Color	| RGB  | Expected Use of color	|        
 |:-------------:	|----------------------- |------------------------------|--------------------------------	|
 | POST          	| Creates a new user.    | fname, lname, email, password, engineer, display_image  | success, status, message       	|
 | DELETE        	| Deletes all users.     | None	                        | success, status, message       	|
