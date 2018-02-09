@@ -7,7 +7,7 @@ http://paletton.com/#uid=13o0u0kllllaFw0g0qFqFg0w0aF
 
 
 | Color	| RGB  | Expected Use of color	|        
-|:-------------:	|----------------------- |------------------------------|--------------------------------	|
-| POST          	| Creates a new user.    | fname, lname, email, password, engineer, display_image  | success, status, message       	|
-| DELETE        	| Deletes all users.     | None	                        | success, status, message       	|
-| GET           	| Get all users.         | None	                        | success, status, message, users	|
+|:-------------:	|----------------------- |------------------------------|	
+| POST          	| Creates a new user.    | fname, lname, email          | 
+| DELETE        	| Deletes all users.     | None	                        |    	
+| GET           	| Get all users.         | None	                        | 	
