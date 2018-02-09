@@ -1,7 +1,8 @@
 The following is a doc for Branding .
-
-![](https://i.imgur.com/h0tOZvu.png)
-
+http://paletton.com/#uid=13o0u0kllllaFw0g0qFqFg0w0aF
+13o0u0kllllaFw0g0qFqFg0w0aF
+\
+![](https://i.imgur.com/iGIXOrT.png)
 | HTTP Requests 	| Description of Action  | Expected Data from Front-End	| Response (JSON)                	|
 |:-------------:	|----------------------- |------------------------------|--------------------------------	|
 | POST          	| Creates a new user.    | fname, lname, email, password, engineer, display_image  | success, status, message       	|
