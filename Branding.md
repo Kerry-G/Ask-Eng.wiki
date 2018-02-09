@@ -8,6 +8,8 @@ http://paletton.com/#uid=13o0u0kllllaFw0g0qFqFg0w0aF
 
 | Color	| RGB  | Expected Use of color	|        
 |:-------------:	|----------------------- |------------------------------|	
-| POST          	| Creates a new user.    | fname, lname, email          | 
-| DELETE        	| Deletes all users.     | None	                        |    	
-| GET           	| Get all users.         | None	                        | 	
+|          	| #022A35    |           | 
+| | #0f414f     | 	                        |    	
+| | #265B6A         | 	                        | 	
+| | #447684     |	                        |    	
+| | #6B939F         | 	                        | 	
