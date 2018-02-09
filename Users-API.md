@@ -39,7 +39,7 @@ The basic structure for the return is `bool success, string status, string messa
 `route: /api/users/12345`
 
 | HTTP Requests 	| Description of Action | Expected Data from Front-End	| Response (JSON)                	|
-|:-------------:	|-----------------------|------------------------------|--------------------------------	|
+|:----------------:	|-----------------------|------------------------------|--------------------------------	|
 | PUT           	| Updates user.         | fname, lname, engineer, display_image | success, status, message|
 | DELETE        	| Deletes user.         | None	| success, status, message       	|
 | GET           	| Get user information. | None    	| success, status, message, user 	| 
