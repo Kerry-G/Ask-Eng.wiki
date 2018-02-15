@@ -20,7 +20,7 @@ usersArray[0].lname
 usersArray[0]['lname']
 ``` 
 
-In this case the value would be `Mongeau`. It is important to realize here that these 'objects' are actually Json. In Python they take on the type `dict` (for dictionary) and are accessed using the square bracket notation. In JavaScript they take on the type `object` and are accessed using the dot notation.
+In this case the value would be `Mongeau`. It is important to realize here that these 'objects' are actually JSON. In Python they take on the type `dict` (for dictionary) and are accessed using the square bracket notation. In JavaScript they take on the type `object` and are accessed using the dot notation.
 
 
 #### User Routes
