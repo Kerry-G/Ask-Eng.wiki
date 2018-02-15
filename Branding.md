@@ -1,15 +1,9 @@
-The following is a doc for Branding, it will contain guidelines for the color palette and when to use them. 
-
-http://paletton.com/#uid=13o0u0kllllaFw0g0qFqFg0w0aF
-
-![](https://i.imgur.com/iGIXOrT.png)
-
-
+The following is a doc for Branding, it will contain guidelines for the color palette and when to use them.
 
 | Color	| RGB  | Expected Use of color	|        
 |:-------------:	|----------------------- |------------------------------|	
-|          	| #022A35    |           | 
-| | #0f414f     | 	                        |    	
-| | #265B6A         | 	                        | 	
+| Alizarin | #ecf0f1   |Main color| 
+| Pomegranate | #c0392b|Darker Main color: mainly for borders] |    	
+| Off-White | #ecf0f1 | Header  | 	
 | | #447684     |	                        |    	
 | | #6B939F         | 	                        | 	
