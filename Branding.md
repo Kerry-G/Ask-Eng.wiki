@@ -5,5 +5,5 @@ The following is a doc for Branding, it will contain guidelines for the color pa
 | Alizarin | #ecf0f1   |Main color| 
 | Pomegranate | #c0392b|Darker Main color: mainly for borders] |    	
 | Off-White | #ecf0f1 | Header  | 	
-| | #447684     |	                        |    	
+| Peter River | #3498db    | Confirm button |    	
 | | #6B939F         | 	                        | 	
