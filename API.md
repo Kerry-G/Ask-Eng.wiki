@@ -1,0 +1,1 @@
+The API for our application is made with Flask.
