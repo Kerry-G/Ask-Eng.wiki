@@ -1,5 +1,3 @@
-The following is a doc for using our back-end API.
-
 ## Users
 
 #### Types Returned: user and users 
