@@ -1,10 +1,10 @@
 The following is a doc for Branding, it will contain guidelines for the color palette and when to use them.
 
-| Color	| RGB  | Expected Use of color	|        
-|:-------------:	|----------------------- |------------------------------|	
-| Alizarin | #e74c3c |Main color| 
-| Pomegranate | #c0392b|Darker Main color: mainly for borders |    	
-| Off-White | #ecf0f1 | Header  | 	
-| Gray | #95a5a6 | Border button| 	
-| Peter River | #3498db    | Confirm button |    	
-| Belize Hole | #2980b9| Border confirm button| 	
+| Color	| RGB  | Expected Use of color	| Swatch |       
+|:-------------:	|----------------------- |------------------------------|-------	
+| Alizarin | #e74c3c |Main color| [view color](http://www.colorhexa.com/e74c3c)
+| Pomegranate | #c0392b |Darker Main color: mainly for borders | [view color](http://www.colorhexa.com/c0392b)   	
+| Off-White | #ecf0f1 | Header  | [view color](http://www.colorhexa.com/ecf0f1)	
+| Gray | #95a5a6 | Border button| [view color](http://www.colorhexa.com/95a5a6)	
+| Peter River | #3498db    | Confirm button | [view color](http://www.colorhexa.com/3498db)	
+| Belize Hole | #2980b9| Border confirm button| [view color](http://www.colorhexa.com/2980b9)	
