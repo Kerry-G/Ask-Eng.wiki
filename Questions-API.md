@@ -22,7 +22,8 @@ When querying multiple questions (for example by user_id or by engineer) the str
 
 For example in a programming language like JavaScript or Python if the variable `questionsArray` contained a questions object we might access the text the first question:
 
-```// JS
+```
+# JS:
 questionsArray[0].text
 # Python: 
 questionsArray[0]['text']
