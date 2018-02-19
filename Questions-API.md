@@ -11,18 +11,18 @@ The answer structure mentioned above is like this.
 
 When querying multiple questions (for example by user_id or by engineer) the structure will be an array of questions without  `answers`.
 
-```[
-{"id": 100, "title": 'How does Questions API work?', "text": 'I want to know!', ...},
-{"id": 101, "title": 'Questions in a list?', "text": 'Same as title', ...},
-{"id": 102, "title": 'I can question?', "text": 'blah blah blah', ...}
-]```
+`[`
+`{"id": 100, "title": 'How does Questions API work?', "text": 'I want to know!', ...},`
+`{"id": 101, "title": 'Questions in a list?', "text": 'Same as title', ...},`
+`{"id": 102, "title": 'I can question?', "text": 'blah blah blah', ...}`
+`]`
 
 For example in a programming language like JavaScript or Python if the variable `questionsArray` contained a questions object we might access the text the first question:
 
-```// JS
-questionsArray[0].text
-# Python: 
-questionsArray[0]['text']```
+`// JS`
+`questionsArray[0].text`
+`# Python: `
+`questionsArray[0]['text']`
 
 In this case it will return 'I want to know!'. Remember these objects are JSON. In Python they map to `dict` and in JavaScript they map to `object`.
 
