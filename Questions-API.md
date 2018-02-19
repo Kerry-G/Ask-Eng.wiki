@@ -23,7 +23,7 @@ For example in a programming language like JavaScript or Python if the variable 
 questionsArray[0].text
 # Python: 
 questionsArray[0]['text']
-
+```
 In this case it will return 'I want to know!'. Remember these objects are JSON. In Python they map to `dict` and in JavaScript they map to `object`.
 
 #### Question routes
