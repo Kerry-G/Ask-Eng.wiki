@@ -4,6 +4,9 @@ When a feature is proposed there needs to be a concrete idea of what is involved
 ## User Stories
 1 point is ~ 10-15 minutes, 5 points is ~ 1 hour
 
+***
+id = 1
+
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
 |Home Page Questions| As any `user`, I want to be able to `view, sort and visit` questions that other's have asked so that I can `view answers` to questions.           	| 20       | Low | High |
@@ -16,6 +19,7 @@ Tasks
 5. Have Question and Answer page made - Jon
 
 ***
+id = 2
 
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
@@ -29,6 +33,7 @@ Tasks
 5. Ability to register must be integrated into system
 
 ***
+id = 3
 
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
@@ -41,6 +46,8 @@ Tasks
 4. Front-End registration component must be coded for registration - Kerry, Ramez
 
 ***
+id = 4
+
 
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
@@ -53,6 +60,7 @@ Tasks
 4. Visual Confirmation for user must be coded
 
 ***
+id = 5
 
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
@@ -66,6 +74,7 @@ Tasks
 5. Front-end component for answer (text, ups, downs) - Jon
 
 ***
+id = 6
 
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
@@ -82,6 +91,7 @@ Tasks
 8. Ability to change profile picture - Jon
 
 ***
+id = 7
 
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
@@ -95,6 +105,7 @@ Tasks
 5. Logout function must be coded - Kerry
 
 ***
+id = 8
 
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
@@ -108,6 +119,7 @@ Tasks
 
 
 ***
+id = 9
 
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
