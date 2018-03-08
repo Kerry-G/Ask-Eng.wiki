@@ -7,6 +7,8 @@
 
 [Application Structure](https://github.com/Kerry-G/Ask-Eng/wiki/Application-Structure)
 
+[Workload Balance] (https://github.com/Kerry-G/Ask-Eng/wiki/Workload-Balance)
+
 [Burndown Chart](https://github.com/Kerry-G/Ask-Eng/wiki/Burndown-Chart)
 
 [Branding](https://github.com/Kerry-G/Ask-Eng/wiki/Branding)
