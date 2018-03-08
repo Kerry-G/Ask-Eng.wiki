@@ -76,9 +76,9 @@ Tasks
 2. API routing for Users must be available for accepting and sending user data - Jon
 3. Front-End routing must be created for Profile page - Jamal
 4. Profile Page component - Ramez, Sharon
-5. Ability to change email
-6. Ability to change password
-7. Ability to change engineering type
+5. Ability to change email - Jamal
+6. Ability to change password - Jamal
+7. Ability to change engineering type - Jamal
 8. Ability to change profile picture - Jon
 
 ***
@@ -106,4 +106,15 @@ Tasks
 3. Registration component must be coded - Ramez, Kerry
 4. Backend must mail user attempting to register - Nico
 
+
+***
+
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+|Search| As a `user`, I want to be able to `search` questions from the home page.           	| 20       | High | High |
+
+Tasks
+1. Backend Search API must be created - Megan
+2. Backend Model must be created - Megan
+3. Frontend must call backend API when searching - Ramez
 
