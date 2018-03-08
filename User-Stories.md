@@ -56,7 +56,7 @@ Tasks
 
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
-|Answer Question| As a `logged in user`, I want to be able to `answer` questions so that I can `get ups and downs` to increase my `score`.           	| 10       | Medium | High |
+|Answer Question| As a `logged in user`, I want to be able to `answer` questions so that I can `get ups and downs` to increase my `score`.           	| 30       | Medium | High |
 
 Tasks
 1. Question and Answer Model must be created - Jon, Nico, Megan
@@ -69,7 +69,7 @@ Tasks
 
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
-|Profile| As a `logged in user`, I want to be able to `view and edit` my `profile` so that I can update my email, change my password, change my engineering type and change my display image.           	| 15       | Medium | Low |
+|Profile| As a `logged in user`, I want to be able to `view and edit` my `profile` so that I can update my email, change my password, change my engineering type and change my display image.           	| 35       | Medium | Low |
 
 Tasks
 1. User model must be created - Jon
@@ -111,7 +111,7 @@ Tasks
 
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
-|Search| As a `user`, I want to be able to `search` questions from the home page.           	| 20       | High | High |
+|Search| As a `user`, I want to be able to `search` questions from the home page.           	| 25       | High | High |
 
 Tasks
 1. Backend Search API must be created - Megan
