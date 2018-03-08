@@ -5,6 +5,8 @@
 ## Software Process
 [User Stories](https://github.com/Kerry-G/Ask-Eng/wiki/User-Stories)
 
+[Application Structure](https://github.com/Kerry-G/Ask-Eng/wiki/Application-Structure)
+
 [Burndown Chart](https://github.com/Kerry-G/Ask-Eng/wiki/Burndown-Chart)
 
 [Branding](https://github.com/Kerry-G/Ask-Eng/wiki/Branding)
