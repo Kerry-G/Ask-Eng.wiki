@@ -1,5 +1,7 @@
 [Home](https://github.com/Kerry-G/Ask-Eng/wiki)
 
+[Installation](https://github.com/Kerry-G/Ask-Eng/blob/master/README.md)
+
 ## Software Process
 [User Stories](https://github.com/Kerry-G/Ask-Eng/wiki/User-Stories)
 
