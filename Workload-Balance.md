@@ -5,4 +5,5 @@
 | 3           	| 5,6,9.         | 85  | 
 
 
-![] (https://i.imgur.com/Tg6D4RL.png)
+![](https://i.imgur.com/Tg6D4RL.png)
+
