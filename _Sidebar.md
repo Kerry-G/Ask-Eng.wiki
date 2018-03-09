@@ -19,3 +19,5 @@
 [Users API](https://github.com/Kerry-G/Ask-Eng/wiki/Users-API)
 
 [Questions API](https://github.com/Kerry-G/Ask-Eng/wiki/Questions-API)
+
+[Search API](https://github.com/Kerry-G/Ask-Eng/wiki/Search-API)
