@@ -7,7 +7,7 @@ In this wiki, you will find information about the web page, the branding of it a
 #### JavaScript
 In /static the JavaScript ReactJs frontend exists.
 * **Make it a component** - If something can be a component, make it one. Re-use components whenever possible.
-* **Naming Convention** - Functions that call the database should be called `handleXXXX`. Components should begin with a capital lettr 
+* **Naming Convention** - Functions that call the database should be called `async getXXXX`. Components should begin with a capital letter. - Every functions should be camelCase. 
 
 #### Python
 In /application the Python backend exists. We employ a strict code style.
