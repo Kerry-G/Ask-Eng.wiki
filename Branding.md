@@ -2,7 +2,7 @@ The following is a doc for Branding, it will contain guidelines for the color pa
 
 | Color	| RGB  | Expected Use of color	| Swatch |       
 |:-------------:	|----------------------- |------------------------------|-------	
-| Alizarin | #e74c3c |Main color| [view color](http://www.colorhexa.com/e74c3c)
+| Alizarin | #e74c3c |Main color|#C0C2CC |[view color](http://www.colorhexa.com/e74c3c)
 | Pomegranate | #c0392b |Darker Main color: mainly for borders | [view color](http://www.colorhexa.com/c0392b)   	
 | Off-White | #ecf0f1 | Header  | [view color](http://www.colorhexa.com/ecf0f1)	
 | Gray | #95a5a6 | Border button| [view color](http://www.colorhexa.com/95a5a6)	
