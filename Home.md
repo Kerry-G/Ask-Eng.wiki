@@ -9,7 +9,7 @@ In /static the JavaScript ReactJs frontend exists.
 * **Make it a component** - If something can be a component, make it one. Re-use components whenever possible.
 * **Naming Convention** - Functions that call the database should be called `async getXXXX`. Every functions should be camelCase. 
 * **Reuse component** - If something is very similar component, use it again.
-* **Use === instead of ==** - == don't check the type of the variable and it can cause weird side-effects. 
+* **ESLint** - == Make sure ESLint is happy when you finish your component.
 
 #### Python
 In /application the Python backend exists. We employ a strict code style.
