@@ -45,10 +45,11 @@ Note below that * indicates the data is optional. Also note that in a GET reques
 | GET           	| Get question.         | *user_id, *question_id, *engineer, *sort  | success, status, message, *question, *questions	|
 
 
+
 `route: /api/qa/tags/<string:id>`
 
 | HTTP Requests 	| Description of Action  | Expected Data from Front-End	| Response (JSON)                	|
 |:-------------:	|----------------------- |------------------------------|--------------------------------	|
 | PUT         	| Update tags.    | tags  | success, status, message     	|      |
 
-
+If you want to get the tags then you just need to get the questions.
