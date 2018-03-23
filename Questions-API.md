@@ -46,8 +46,9 @@ Note below that * indicates the data is optional. Also note that in a GET reques
 
 
 `route: /api/qa/tags/<string:id>`
+
 | HTTP Requests 	| Description of Action  | Expected Data from Front-End	| Response (JSON)                	|
 |:-------------:	|----------------------- |------------------------------|--------------------------------	|
-| PUT         	| Update tags.    | tags  | success, status, message     	||
+| PUT         	| Update tags.    | tags  | success, status, message     	|      |
 
 
