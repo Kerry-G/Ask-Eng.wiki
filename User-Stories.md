@@ -1,5 +1,5 @@
 ## Reasons for User Stories
-When a feature is proposed there needs to be a concrete idea of what is involved to deliver this feature: the high level steps to implement, the time allocated, risk, priority and most importantly the purpose to the a user of the feature.
+When a feature is proposed there needs to be a concrete idea of what is involved to deliver the feature: the high level steps to implement, the time allocated, risk, priority and most importantly the purpose to the user of the feature.
 
 ## User Stories
 1 point is ~ 10-15 minutes, 5 points is ~ 1 hour
