@@ -130,3 +130,26 @@ Tasks
 2. Backend Model must be created - Megan
 3. Frontend must call backend API when searching - Ramez
 
+***
+id = 10
+
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+|Testing| As an `admin`, I want to be able to `test` all components on front-end and assert that all backend-models work properly.           	| 30       | Low | High |
+
+Tasks
+1. Front-end tests need to be configured - Kerry
+2. Front-end tests need to be developed - Kerry
+3. Back-end tests need to be configured - Nico
+4. Back-end tests need to be developed - Nico, Jon
+
+***
+id = 11
+
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+|Tags| As a `logged-in user`, I want to be able to `add` tags to questions after I ask them.           	| 10       | Low | Medium |
+
+Tasks
+1. Backend-end schema changes to question must be added - Jon
+2. Ability to add new tags must be added to the question component - Kerry
