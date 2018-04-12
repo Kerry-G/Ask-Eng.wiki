@@ -18,6 +18,10 @@ Tasks
 4. Front-end component for listing Questions (sorting the list) must be coded - Kerry
 5. Have Question and Answer page made - Jon
 
+Acceptance Test 
+
+Go to front-page of site. Questions should be listed. Click on a question and get linked to the question page. If you reach the question page the test passes unless there are no questions (this also passes). Any errors fail the test.
+
 ***
 id = 2
 
@@ -32,6 +36,10 @@ Tasks
 4. Front-End Component must be coded for logging in - Kerry
 5. Ability to register must be integrated into system
 
+Acceptance Test 
+
+Go to home page. Click on the input box for logging in, type valid username and valid password. Click login button. If no errors occur then the test passes. If no valid credentials exist, click register and fill in information. Attempt to login again. 
+
 ***
 id = 3
 
@@ -44,6 +52,10 @@ Tasks
 2. API Routing for users must be available  - Jon
 3. Password must be correctly hashed - Jon
 4. Front-End registration component must be coded for registration - Kerry, Ramez
+
+Acceptance Test 
+
+Go to register on home page. Fill in valid names, email, password and software engineering discipline. Click next filling in information until the modal closes. Check the email account you entered for an email from AskEng. Attempt to login. If you cannot log in, do not receive an email or get an error at any point then the test fails.
 
 ***
 id = 4
@@ -59,6 +71,10 @@ Tasks
 3. Front-end component for asking question (title, text, engineer) - Kerry
 4. Visual Confirmation for user must be coded
 
+Acceptance Test 
+
+On the home page log in. An input box with a title, text and engineering option should display. Enter in the information required (title, text, option) and click the Ask button. If the form denies you being able to ask a question, gives you any errors or the question does not appear below after asking then the test fails.
+
 ***
 id = 5
 
@@ -72,6 +88,10 @@ Tasks
 3. Front-end component for question (title, text, engineer, ups, downs) - Jon
 4. Front-end component for answering question (text) - Jon
 5. Front-end component for answer (text, ups, downs) - Jon
+
+Acceptance Test 
+
+Log in using valid credentials. Once logged in then click on a question from the home page. You will be brought to the question page. On this page enter text into an answer input and click on Answer Question. If the answer does not appear below, you cannot reach a question page (unless database is empty), or any errors occur then the test fails.
 
 ***
 id = 6
@@ -90,6 +110,10 @@ Tasks
 7. Ability to change engineering type - Jamal
 8. Ability to change profile picture - Jon
 
+Acceptance Test 
+
+Log in using valid credentials. Go to the profile page using the top menu bar. On the profile page click edit profile to begin editing the various fields. Change all information. Click Save. Refresh. If the information does not save upon refresh, saves incorrectly, displays any errors or one cannot reach the profile page then the test fails.
+
 ***
 id = 7
 
@@ -104,6 +128,10 @@ Tasks
 4. Profile page must be available
 5. Logout function must be coded - Kerry
 
+Acceptance Test 
+
+Log in using valid credentials. Go to top bar. If the profile page link or log out button is not present the test fails. Click the log out button. If the page returns to a logged out state then the test passes, else the test fails.
+
 ***
 id = 8
 
@@ -117,6 +145,9 @@ Tasks
 3. Registration component must be coded - Ramez, Kerry
 4. Backend must mail user attempting to register - Nico
 
+Acceptance Test 
+
+Refer to registration user story. If the email is not received then this acceptance test fails.
 
 ***
 id = 9
@@ -126,9 +157,11 @@ id = 9
 |Search| As a `user`, I want to be able to `search` questions from the home page.           	| 25       | High | High |
 
 Tasks
-1. Backend Search API must be created - Megan
-2. Backend Model must be created - Megan
-3. Frontend must call backend API when searching - Ramez
+1. Front end searches from available questions - Kerry
+
+Acceptance Test 
+
+Go to the home page. If the user types into the search bar, exact string matches of the questions below should be the only questions left. If no matches occur even though the string is a direct match the test fails.
 
 ***
 id = 10
@@ -143,6 +176,10 @@ Tasks
 3. Back-end tests need to be configured - Nico
 4. Back-end tests need to be developed - Nico, Jon
 
+Acceptance Test 
+
+Check Travis CI, does everything pass? If yes, this acceptance test passes, else this test fails.
+
 ***
 id = 11
 
@@ -153,3 +190,7 @@ id = 11
 Tasks
 1. Backend-end schema changes to question must be added - Jon
 2. Ability to add new tags must be added to the question component - Kerry
+
+Acceptance Test 
+
+Go to front-page of site. Login using valid credentials. Ask question. On question page enter in tags. If tags are displayed then the test passes, else the test fails.
