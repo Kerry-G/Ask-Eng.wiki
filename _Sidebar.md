@@ -13,6 +13,8 @@
 
 [Branding](https://github.com/Kerry-G/Ask-Eng/wiki/Branding)
 
+[Code Style and Conventions](https://github.com/Kerry-G/Ask-Eng/wiki/Conventions)
+
 ## API
 [Introduction to API](https://github.com/Kerry-G/Ask-Eng/wiki/Introduction-the-API)
 
