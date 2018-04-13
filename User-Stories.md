@@ -125,7 +125,7 @@ Tasks
 1. User model must be created - Jon
 2. API routing for Users must be available for accepting and sending user data - Jon
 3. Dropdown component must be created - Ramez
-4. Profile page must be available
+4. Profile page must be available - Sharon
 5. Logout function must be coded - Kerry
 
 Acceptance Test 
