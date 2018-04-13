@@ -12,9 +12,9 @@ id = 1
 |Home Page Questions| As any `user`, I want to be able to `view, sort and visit` questions that other's have asked so that I can `view answers` to questions.           	| 20       | Low | High |
 
 Tasks
-1. Question Model must be created - Jon, Nico, Meganm, Michael
+1. Question Model must be created - Jon, Nico, Megan, Michael
 2. API Routing for Questions and Answers must be available (sort on backend) - Jon, Nico
-3. Front-end component for Question must be coded - Kerry
+3. Front-end component for Question must be coded - Kerry, Sharon
 4. Front-end component for listing Questions (sorting the list) must be coded - Kerry
 5. Have Question and Answer page made - Jon
 
@@ -68,7 +68,7 @@ id = 4
 Tasks
 1. Question Model must be created - Jon, Nico, Megan, Michael
 2. API Routing for accepting new Questions must be available - Jon, Nico
-3. Front-end component for asking question (title, text, engineer) - Kerry
+3. Front-end component for asking question (title, text, engineer) - Kerry, Sharon
 4. Visual Confirmation for user must be coded
 
 Acceptance Test 
@@ -85,9 +85,9 @@ id = 5
 Tasks
 1. Question and Answer Model must be created - Jon, Nico, Megan, Michael
 2. API Routing for accepting new Answers must be available - Jon, Nico
-3. Front-end component for question (title, text, engineer, ups, downs) - Jon
-4. Front-end component for answering question (text) - Jon
-5. Front-end component for answer (text, ups, downs) - Jon
+3. Front-end component for question (title, text, engineer, ups, downs) - Jon, Sharon
+4. Front-end component for answering question (text) - Jon, Sharon
+5. Front-end component for answer (text, ups, downs) - Jon, Sharon
 
 Acceptance Test 
 
@@ -158,7 +158,7 @@ id = 9
 |Search| As a `user`, I want to be able to `search` questions from the home page.           	| 25       | High | High |
 
 Tasks
-1. Front end searches from available questions - Kerry
+1. Front end searches from available questions - Kerry, Sharon
 
 Acceptance Test 
 
