@@ -12,7 +12,7 @@ id = 1
 |Home Page Questions| As any `user`, I want to be able to `view, sort and visit` questions that other's have asked so that I can `view answers` to questions.           	| 20       | Low | High |
 
 Tasks
-1. Question Model must be created - Jon, Nico, Megan
+1. Question Model must be created - Jon, Nico, Meganm, Michael
 2. API Routing for Questions and Answers must be available (sort on backend) - Jon, Nico
 3. Front-end component for Question must be coded - Kerry
 4. Front-end component for listing Questions (sorting the list) must be coded - Kerry
@@ -30,7 +30,7 @@ id = 2
 |Login| As a `logged out user with an account`, I want to be able to `login` so that I can `ask and answer` questions.           	| 20       | High | High |
 
 Tasks
-1. User Model must be created - Jon, Nico
+1. User Model must be created - Jon, Nico, Michael
 2. API Routing for users must be available  - Jon
 3. Password must be correctly hashed - Jon
 4. Front-End Component must be coded for logging in - Kerry
@@ -66,7 +66,7 @@ id = 4
 |Ask Question| As a `logged in user`, I want to be able to `ask` questions by a type of `engineering` so that I can `get answers` to my questions.           	| 15       | Medium | High |
 
 Tasks
-1. Question Model must be created - Jon, Nico, Megan
+1. Question Model must be created - Jon, Nico, Megan, Michael
 2. API Routing for accepting new Questions must be available - Jon, Nico
 3. Front-end component for asking question (title, text, engineer) - Kerry
 4. Visual Confirmation for user must be coded
@@ -83,7 +83,7 @@ id = 5
 |Answer Question| As a `logged in user`, I want to be able to `answer` questions so that I can `get ups and downs` to increase my `score`.           	| 30       | Medium | High |
 
 Tasks
-1. Question and Answer Model must be created - Jon, Nico, Megan
+1. Question and Answer Model must be created - Jon, Nico, Megan, Michael
 2. API Routing for accepting new Answers must be available - Jon, Nico
 3. Front-end component for question (title, text, engineer, ups, downs) - Jon
 4. Front-end component for answering question (text) - Jon
