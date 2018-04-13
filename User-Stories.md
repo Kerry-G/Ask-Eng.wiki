@@ -109,6 +109,7 @@ Tasks
 6. Ability to change password - Jamal
 7. Ability to change engineering type - Jamal
 8. Ability to change profile picture - Jon
+9. Changes must be saved in the database - Nico
 
 Acceptance Test 
 
